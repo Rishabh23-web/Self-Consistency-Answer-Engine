@@ -1,0 +1,21 @@
+{
+  "name": "assignment-2-multi-agent-model",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=backend/.env backend/index.js",
+    "dev": "node --watch --env-file=backend/.env backend/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "openai": "^6.45.0",
+    "zod": "^4.4.3"
+  }
+}
